@@ -23,7 +23,8 @@ export interface Run {
   flags: Record<string, boolean>;
   stoolAt: 'room' | 'inv' | 'tree' | 'goat';
   trapBaitedAt: number;        // время (мс игры), когда положили сыр; 0 — нет
-  thawStartedAt: number;       // когда положили лапы под лампу; 0 — нет
+  microwaveAt: number;         // когда поставили лапы в микроволновку; 0 — нет
+  code: number[];              // код сейфа: снежинка (магнит), бант (бирка), лицо (манекен)
   revealed: Partial<Record<Slot, number[]>>; // какие подсказки уже проявились
   playMs: number;
 }
@@ -44,13 +45,19 @@ export interface Profile {
 }
 
 export const AUTHOR_TIME = { hour: 3, minute: 40 };
-export const CAGE_CODE = '413';
+
+/** Три разные цифры от 1 до 9. */
+function randomCode(): number[] {
+  const d = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+  for (let i = d.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [d[i], d[j]] = [d[j], d[i]]; }
+  return d.slice(0, 3);
+}
 
 export function newRun(): Run {
   return {
     letterSeen: false, insCoverSeen: false, boxOpened: false,
     inventory: [], placed: {}, obtained: [], cut: [], flags: {},
-    stoolAt: 'room', trapBaitedAt: 0, thawStartedAt: 0, revealed: {}, playMs: 0,
+    stoolAt: 'room', trapBaitedAt: 0, microwaveAt: 0, code: randomCode(), revealed: {}, playMs: 0,
   };
 }
 

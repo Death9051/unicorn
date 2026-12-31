@@ -1,9 +1,9 @@
 import Phaser from 'phaser';
-import { Button, Cursor, txt, W, H, FONT_HAND, fadeTo } from '../ui';
+import { Button, Cursor, txt, W, H, FONT_HAND, fadeTo, place } from '../ui';
 import { t, TX, AUTHOR } from '../i18n';
 import { profile, saveProfile, AUTHOR_TIME } from '../state';
 import { sfx, stopAllLoops } from '../audio';
-import { COL, SYMBOLS, SYMBOL_POLY, SYMBOL_SHAKE, SYMBOL_LOGO } from '../art';
+import { SYMBOLS, SYMBOL_POLY, SYMBOL_SHAKE, SYMBOL_LOGO, box } from '../art';
 
 export class AuthorScene extends Phaser.Scene {
   constructor() { super('Author'); }
@@ -11,46 +11,46 @@ export class AuthorScene extends Phaser.Scene {
   create(): void {
     stopAllLoops();
     this.cameras.main.fadeIn(400);
-    this.add.rectangle(0, 0, W, H, 0x151c27).setOrigin(0);
-    new Button(this, 200, 90, t(TX.back), () => fadeTo(this, 'Menu', undefined, 300), 0.7);
-    this.input.keyboard?.on('keydown-ESC', () => fadeTo(this, 'Menu', undefined, 300));
+    this.add.rectangle(0, 0, W, H, 0x000000).setOrigin(0);
     if (profile.authorStage <= 1) this.lock();
     else if (profile.authorStage === 2) this.clockHint();
     else this.author();
+    new Button(this, 190, 80, t(TX.back), () => fadeTo(this, 'Menu', undefined, 300), 0.6);
+    this.input.keyboard?.on('keydown-ESC', () => fadeTo(this, 'Menu', undefined, 300));
     Cursor.attach(this);
   }
 
-  /** Этап 1: замок из трёх символов. */
+  /** Этап 1: замок из трёх символов (полянка, настройки, логотип). */
   private lock(): void {
-    this.add.image(W / 2, H / 2 + 20, 'panelBig');
-    txt(this, W / 2, 170, t(AUTHOR.lockTitle), 54, '#1e1a1d', { fontFamily: FONT_HAND }).setOrigin(0.5);
+    place(this, 'author_lock', 0, -60);
     const answer = [SYMBOL_POLY, SYMBOL_SHAKE, SYMBOL_LOGO];
     const hints = [AUTHOR.hintPoly, AUTHOR.hintShake, AUTHOR.hintLogo];
     const chosen: (string | null)[] = [null, null, null];
     let sel = 0;
     const cells: Phaser.GameObjects.Image[] = [], shown: Phaser.GameObjects.Image[] = [];
     answer.forEach((_a, i) => {
-      const x = W / 2 + (i - 1) * 420, y = 400;
-      const c = this.add.image(x, y, 'symCell').setInteractive();
+      const x = W / 2 + (i - 1) * 300, y = 440;
+      const c = this.add.image(x, y, 'author_cell').setInteractive();
       c.on('pointerup', () => { sel = i; refresh(); sfx.click(); });
       c.on('pointerover', () => Cursor.set('hand')); c.on('pointerout', () => Cursor.set('normal'));
       cells.push(c);
-      shown.push(this.add.image(x, y, 'sym_spiral').setVisible(false).setScale(1));
-      txt(this, x, y + 110, t(hints[i]), 28, '#1e1a1d', { fontFamily: FONT_HAND, wordWrap: { width: 380 } }).setOrigin(0.5, 0);
+      shown.push(this.add.image(x, y, SYMBOL_POLY).setScale(0.6).setVisible(false));
+      txt(this, x, y + 110, t(hints[i]), 26, '#ffffff', { fontFamily: FONT_HAND, wordWrap: { width: 280 } }).setOrigin(0.5, 0);
     });
     const refresh = () => {
-      cells.forEach((c, i) => c.setTint(i === sel ? COL.lamp : 0xffffff));
-      shown.forEach((s, i) => { if (chosen[i]) s.setTexture('sym_' + chosen[i]).setVisible(true); else s.setVisible(false); });
+      cells.forEach((c, i) => c.setTint(i === sel ? 0xffe3a3 : 0xffffff));
+      shown.forEach((s, i) => { if (chosen[i]) s.setTexture(chosen[i]!).setVisible(true); else s.setVisible(false); });
     };
-    // Набор символов (3 настоящих и обманки), порядок постоянный
-    const pool = [...SYMBOLS].sort((a, b) => (a.charCodeAt(1) * 7) % 11 - (b.charCodeAt(1) * 7) % 11);
+    const pk = box('author_picker');
+    this.add.image(W / 2, 900, 'author_picker');
+    const pool = [SYMBOLS[3], SYMBOLS[1], SYMBOLS[6], SYMBOLS[0], SYMBOLS[5], SYMBOLS[2], SYMBOLS[7], SYMBOLS[4]];
     pool.forEach((s, i) => {
-      const x = W / 2 + (i - (pool.length - 1) / 2) * 150, y = 790;
-      const im = this.add.image(x, y, 'sym_' + s).setScale(0.9).setInteractive();
+      const x = W / 2 - pk.w / 2 + 60 + i * ((pk.w - 120) / 7), y = 900;
+      const im = this.add.image(x, y, s).setScale(0.42).setInteractive();
       im.on('pointerup', () => { chosen[sel] = s; sel = (sel + 1) % 3; refresh(); sfx.click(); check(); });
-      im.on('pointerover', () => { im.setScale(1); Cursor.set('hand'); }); im.on('pointerout', () => { im.setScale(0.9); Cursor.set('normal'); });
+      im.on('pointerover', () => { im.setScale(0.48); Cursor.set('hand'); }); im.on('pointerout', () => { im.setScale(0.42); Cursor.set('normal'); });
     });
-    const msg = txt(this, W / 2, 920, '', 32, '#9c1d24', { fontFamily: FONT_HAND }).setOrigin(0.5);
+    const msg = txt(this, W / 2, 1030, '', 30, '#ff8a8a', { fontFamily: FONT_HAND }).setOrigin(0.5);
     const check = () => {
       if (chosen.some(c => !c)) return;
       if (chosen.every((c, i) => c === answer[i])) {
@@ -63,20 +63,17 @@ export class AuthorScene extends Phaser.Scene {
 
   /** Этап 2: циферблат с нужным временем (выставить на часах в мастерской). */
   private clockHint(): void {
-    const cx = W / 2, cy = H / 2 + 20, R = 300;
-    const g = this.add.graphics();
-    g.fillStyle(COL.paper, 1); g.fillCircle(cx, cy, R); g.lineStyle(16, COL.stickD, 1); g.strokeCircle(cx, cy, R);
-    for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2 - Math.PI / 2; g.lineStyle(i % 3 ? 5 : 10, COL.ink, 1); g.lineBetween(cx + Math.cos(a) * (R - 46), cy + Math.sin(a) * (R - 46), cx + Math.cos(a) * (R - 14), cy + Math.sin(a) * (R - 14)); }
-    const ah = (AUTHOR_TIME.hour % 12) / 12 * Math.PI * 2 - Math.PI / 2, am = (AUTHOR_TIME.minute / 60) * Math.PI * 2 - Math.PI / 2;
-    g.lineStyle(20, COL.ink, 1); g.lineBetween(cx, cy, cx + Math.cos(ah) * 160, cy + Math.sin(ah) * 160);
-    g.lineStyle(12, COL.accent, 1); g.lineBetween(cx, cy, cx + Math.cos(am) * 245, cy + Math.sin(am) * 245);
-    g.fillStyle(COL.ink, 1); g.fillCircle(cx, cy, 16);
+    place(this, 'author_clock');
+    const hb = box('author_clock_hour'), mb = box('author_clock_minute');
+    const c = { x: 960, y: 540 };
+    const hand = (key: string, b: typeof hb, deg: number) => this.add.image(c.x, c.y, key).setOrigin((c.x - b.x) / b.w, (c.y - b.y) / b.h).setAngle(deg);
+    hand('author_clock_hour', hb, (AUTHOR_TIME.hour % 12) * 30); // часовая — ровно на цифре, как её выставлять в мастерской
+    hand('author_clock_minute', mb, AUTHOR_TIME.minute * 6);
   }
 
-  /** Этап 3: экран автора (заглушка). */
+  /** Этап 3: экран автора. */
   private author(): void {
-    this.add.image(W / 2, H / 2 + 20, 'panelBig');
-    txt(this, W / 2, 260, t(AUTHOR.authorTitle), 80, '#1e1a1d', { fontFamily: FONT_HAND }).setOrigin(0.5);
-    txt(this, W / 2, 480, t(AUTHOR.authorText), 40, '#1e1a1d', { wordWrap: { width: 1100 } }).setOrigin(0.5);
+    place(this, 'author_page');
+    txt(this, 1340, 460, AUTHOR.authorName, 72, '#ffffff', { fontFamily: FONT_HAND }).setOrigin(0, 0.5);
   }
 }

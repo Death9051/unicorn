@@ -1,0 +1,1738 @@
+{
+"author_lock": [
+"author",
+0,
+0,
+1920,
+1080,
+1
+],
+"author_clock": [
+"author",
+0,
+0,
+1920,
+1080,
+2
+],
+"author_clock_hour": [
+"author",
+920,
+341,
+80,
+232,
+3
+],
+"author_clock_minute": [
+"author",
+938,
+244,
+44,
+344,
+4
+],
+"author_page": [
+"author",
+0,
+0,
+1920,
+1080,
+5
+],
+"build_bg": [
+"build_bg",
+0,
+0,
+1920,
+1080,
+1
+],
+"closeup_table": [
+"closeup_craft",
+250,
+130,
+1420,
+820,
+1
+],
+"closeup_knit_1": [
+"closeup_craft",
+448,
+148,
+1028,
+688,
+2
+],
+"closeup_knit_2": [
+"closeup_craft",
+448,
+148,
+998,
+658,
+3
+],
+"closeup_knit_3": [
+"closeup_craft",
+478,
+184,
+904,
+662,
+4
+],
+"closeup_carve_1": [
+"closeup_craft",
+370,
+265,
+1115,
+551,
+5
+],
+"closeup_carve_2": [
+"closeup_craft",
+370,
+260,
+1115,
+597,
+6
+],
+"closeup_carve_3": [
+"closeup_craft",
+490,
+492,
+916,
+379,
+7
+],
+"closeup_desk": [
+"closeup_desk",
+250,
+130,
+1420,
+820,
+1
+],
+"closeup_drawer_1": [
+"closeup_desk",
+289,
+255,
+452,
+636,
+2
+],
+"closeup_drawer_2": [
+"closeup_desk",
+734,
+255,
+453,
+634,
+3
+],
+"closeup_drawer_3": [
+"closeup_desk",
+1089,
+255,
+527,
+679,
+4
+],
+"closeup_wall": [
+"closeup_other",
+250,
+130,
+1420,
+820,
+1
+],
+"closeup_goat": [
+"closeup_other",
+598,
+169,
+682,
+759,
+2
+],
+"closeup_goat_horn": [
+"closeup_other",
+1000,
+143,
+316,
+307,
+3
+],
+"closeup_clock": [
+"closeup_other",
+594,
+174,
+732,
+732,
+4
+],
+"closeup_clock_hour": [
+"closeup_other",
+911,
+353,
+98,
+236,
+5
+],
+"closeup_clock_minute": [
+"closeup_other",
+925,
+273,
+70,
+338,
+6
+],
+"closeup_aquarium": [
+"closeup_other",
+250,
+130,
+1420,
+820,
+7
+],
+"closeup_fish_1": [
+"closeup_other",
+703,
+318,
+262,
+192,
+8
+],
+"closeup_fish_2": [
+"closeup_other",
+515,
+538,
+262,
+192,
+9
+],
+"closeup_fish_2_blind": [
+"closeup_other",
+515,
+538,
+262,
+192,
+10
+],
+"closeup_safe": [
+"closeup_safe",
+250,
+130,
+1420,
+820,
+1
+],
+"safe_digit_1": [
+"closeup_safe",
+681,
+494,
+42,
+110,
+2
+],
+"safe_digit_2": [
+"closeup_safe",
+675,
+493,
+69,
+111,
+3
+],
+"safe_digit_3": [
+"closeup_safe",
+676,
+494,
+70,
+109,
+4
+],
+"safe_digit_4": [
+"closeup_safe",
+675,
+494,
+71,
+110,
+5
+],
+"safe_digit_5": [
+"closeup_safe",
+676,
+495,
+68,
+108,
+6
+],
+"safe_digit_6": [
+"closeup_safe",
+677,
+496,
+65,
+108,
+7
+],
+"safe_digit_7": [
+"closeup_safe",
+675,
+497,
+70,
+107,
+8
+],
+"safe_digit_8": [
+"closeup_safe",
+675,
+494,
+70,
+110,
+9
+],
+"safe_digit_9": [
+"closeup_safe",
+678,
+496,
+63,
+108,
+10
+],
+"closeup_safe_open": [
+"closeup_safe",
+250,
+130,
+1420,
+820,
+11
+],
+"digit_1": [
+"digits",
+16,
+4,
+22,
+56,
+1
+],
+"digit_2": [
+"digits",
+78,
+4,
+35,
+55,
+2
+],
+"digit_3": [
+"digits",
+142,
+4,
+36,
+55,
+3
+],
+"digit_4": [
+"digits",
+205,
+5,
+36,
+54,
+4
+],
+"digit_5": [
+"digits",
+270,
+6,
+35,
+53,
+5
+],
+"digit_6": [
+"digits",
+334,
+6,
+34,
+54,
+6
+],
+"digit_7": [
+"digits",
+397,
+6,
+36,
+53,
+7
+],
+"digit_8": [
+"digits",
+461,
+5,
+35,
+55,
+8
+],
+"digit_9": [
+"digits",
+527,
+6,
+33,
+53,
+9
+],
+"ending_chimera": [
+"ending_chimera",
+0,
+0,
+1920,
+1080,
+1
+],
+"ending_soulless": [
+"ending_soulless",
+0,
+0,
+1920,
+1080,
+1
+],
+"ending_unicorn_back": [
+"ending_unicorn",
+0,
+0,
+1920,
+776,
+1
+],
+"ending_unicorn_front": [
+"ending_unicorn",
+0,
+165,
+1920,
+915,
+2
+],
+"glade_grass": [
+"glade",
+0,
+0,
+1920,
+1080,
+1
+],
+"glade_sign": [
+"glade",
+104,
+543,
+448,
+445,
+2
+],
+"glade_grass_front": [
+"glade",
+0,
+989,
+1920,
+91,
+3
+],
+"glade_hands": [
+"glade",
+0,
+0,
+1920,
+1080,
+4
+],
+"hand_01": [
+"glade",
+513,
+617,
+160,
+463,
+5
+],
+"hand_02": [
+"glade",
+513,
+645,
+160,
+435,
+6
+],
+"hand_03": [
+"glade",
+555,
+737,
+108,
+343,
+7
+],
+"hand_04": [
+"glade",
+573,
+781,
+88,
+299,
+8
+],
+"glade_hands_front": [
+"glade",
+0,
+894,
+1920,
+186,
+9
+],
+"item_feet_raw": [
+"items",
+1563,
+756,
+229,
+231,
+2
+],
+"item_cheese": [
+"items",
+1088,
+781,
+224,
+178,
+3
+],
+"item_branch": [
+"items",
+608,
+779,
+227,
+204,
+4
+],
+"item_yarn": [
+"items",
+140,
+765,
+220,
+224,
+5
+],
+"item_scarf": [
+"items",
+1567,
+417,
+231,
+238,
+6
+],
+"item_key": [
+"items",
+1089,
+422,
+225,
+225,
+8
+],
+"item_net": [
+"items",
+608,
+432,
+224,
+206,
+9
+],
+"item_screwdriver": [
+"items",
+125,
+441,
+228,
+188,
+10
+],
+"item_chisel": [
+"items",
+1568,
+107,
+225,
+185,
+11
+],
+"item_needles": [
+"items",
+1095,
+86,
+212,
+234,
+12
+],
+"item_comb": [
+"items",
+610,
+95,
+219,
+209,
+13
+],
+"item_knife": [
+"items",
+160,
+88,
+159,
+225,
+14
+],
+"bg_room": [
+"room_bg",
+0,
+0,
+4480,
+1080,
+1
+],
+"bg_shadows": [
+"room_bg",
+658,
+715,
+2872,
+295,
+2
+],
+"bg_over_uneasy": [
+"room_bg",
+27,
+0,
+4453,
+833,
+3
+],
+"bg_over_creepy": [
+"room_bg",
+126,
+0,
+4354,
+1040,
+4
+],
+"canary": [
+"room_center",
+972,
+363,
+57,
+60,
+2
+],
+"cage": [
+"room_center",
+877,
+241,
+187,
+530,
+3
+],
+"cage_open": [
+"room_center",
+877,
+241,
+194,
+530,
+4
+],
+"clock": [
+"room_center",
+521,
+149,
+158,
+158,
+5
+],
+"clock_empty": [
+"room_center",
+521,
+149,
+158,
+173,
+6
+],
+"clock_hour": [
+"room_center",
+591,
+189,
+18,
+54,
+7
+],
+"clock_minute": [
+"room_center",
+594,
+176,
+13,
+71,
+8
+],
+"pivot_clock": [
+"room_center",
+596,
+224,
+8,
+8,
+9
+],
+"aquarium": [
+"room_center",
+54,
+374,
+349,
+409,
+10
+],
+"fish_02": [
+"room_center",
+222,
+439,
+52,
+34,
+11
+],
+"fish_02_blind": [
+"room_center",
+222,
+439,
+52,
+34,
+12
+],
+"fish_01": [
+"room_center",
+276,
+414,
+53,
+34,
+13
+],
+"fish_food": [
+"room_center",
+99,
+466,
+40,
+49,
+14
+],
+"desk": [
+"room_desk",
+0,
+751,
+2760,
+329,
+1
+],
+"desk_clutter": [
+"room_desk",
+318,
+880,
+2175,
+161,
+2
+],
+"desk_manual": [
+"room_desk",
+651,
+818,
+440,
+137,
+3
+],
+"lamp": [
+"room_desk",
+1807,
+388,
+267,
+441,
+4
+],
+"trophy_soulless": [
+"room_desk",
+1662,
+705,
+74,
+119,
+5
+],
+"trophy_chimera": [
+"room_desk",
+1747,
+703,
+74,
+119,
+6
+],
+"trophy_unicorn": [
+"room_desk",
+1832,
+699,
+74,
+119,
+7
+],
+"tree": [
+"room_left",
+715,
+120,
+459,
+634,
+2
+],
+"tree_cut": [
+"room_left",
+818,
+549,
+74,
+44,
+3
+],
+"tree_top": [
+"room_left",
+904,
+54,
+42,
+72,
+4
+],
+"goat": [
+"room_left",
+112,
+55,
+235,
+261,
+5
+],
+"goat_horn": [
+"room_left",
+247,
+46,
+111,
+109,
+6
+],
+"armchair": [
+"room_left",
+99,
+371,
+511,
+618,
+7
+],
+"cat": [
+"room_left",
+335,
+570,
+134,
+157,
+8
+],
+"cat_combed": [
+"room_left",
+335,
+570,
+120,
+157,
+9
+],
+"box": [
+"room_left",
+595,
+698,
+311,
+249,
+10
+],
+"box_open": [
+"room_left",
+572,
+657,
+367,
+293,
+11
+],
+"box_tag": [
+"room_left",
+647,
+787,
+90,
+71,
+12
+],
+"door": [
+"room_right",
+1067,
+0,
+370,
+890,
+2
+],
+"scarf_hook": [
+"room_right",
+1489,
+153,
+98,
+351,
+3
+],
+"fridge": [
+"room_right",
+477,
+147,
+308,
+663,
+4
+],
+"fridge_open": [
+"room_right",
+469,
+148,
+316,
+732,
+5
+],
+"magnet": [
+"room_right",
+665,
+360,
+38,
+49,
+6
+],
+"dresser": [
+"room_right",
+56,
+444,
+405,
+344,
+7
+],
+"drawer_3": [
+"room_right",
+103,
+628,
+340,
+159,
+8
+],
+"drawer_2": [
+"room_right",
+105,
+548,
+337,
+146,
+9
+],
+"drawer_1": [
+"room_right",
+105,
+468,
+337,
+141,
+10
+],
+"microwave": [
+"room_right",
+221,
+371,
+189,
+97,
+11
+],
+"microwave_on": [
+"room_right",
+222,
+372,
+187,
+96,
+12
+],
+"microwave_open": [
+"room_right",
+201,
+371,
+210,
+121,
+13
+],
+"mannequin": [
+"room_right",
+762,
+321,
+149,
+532,
+14
+],
+"mannequin_face_1": [
+"room_right",
+800,
+356,
+73,
+76,
+15
+],
+"mannequin_face_2": [
+"room_right",
+800,
+356,
+74,
+74,
+16
+],
+"mannequin_face_3": [
+"room_right",
+800,
+356,
+73,
+76,
+17
+],
+"mannequin_face_4": [
+"room_right",
+800,
+356,
+73,
+76,
+18
+],
+"mannequin_face_5": [
+"room_right",
+800,
+356,
+74,
+74,
+19
+],
+"mannequin_face_6": [
+"room_right",
+800,
+356,
+73,
+76,
+20
+],
+"mannequin_face_7": [
+"room_right",
+800,
+356,
+73,
+76,
+21
+],
+"mannequin_face_8": [
+"room_right",
+800,
+356,
+74,
+76,
+22
+],
+"mannequin_face_9": [
+"room_right",
+800,
+356,
+73,
+76,
+23
+],
+"mannequin_scarf": [
+"room_right",
+766,
+309,
+142,
+185,
+24
+],
+"mannequin_combed": [
+"room_right",
+761,
+309,
+152,
+202,
+25
+],
+"trap": [
+"room_right",
+352,
+707,
+82,
+64,
+26
+],
+"trap_rat": [
+"room_right",
+337,
+708,
+145,
+63,
+27
+],
+"stool": [
+"room_right",
+69,
+634,
+162,
+263,
+28
+],
+"scare_mannequin": [
+"scares",
+0,
+0,
+1920,
+1080,
+1
+],
+"scare_unicorn": [
+"scares",
+0,
+0,
+1920,
+1080,
+2
+],
+"scare_palm": [
+"scares",
+165,
+20,
+1685,
+1060,
+3
+],
+"blood_drip_01": [
+"scares",
+587,
+0,
+695,
+258,
+4
+],
+"blood_drip_02": [
+"scares",
+727,
+0,
+431,
+266,
+5
+],
+"symbol_01": [
+"symbols",
+350,
+216,
+200,
+222,
+1
+],
+"symbol_02": [
+"symbols",
+684,
+221,
+208,
+216,
+2
+],
+"symbol_03": [
+"symbols",
+1025,
+254,
+188,
+169,
+3
+],
+"symbol_04": [
+"symbols",
+1368,
+222,
+138,
+217,
+4
+],
+"symbol_05": [
+"symbols",
+336,
+659,
+224,
+142,
+5
+],
+"symbol_06": [
+"symbols",
+683,
+640,
+221,
+184,
+6
+],
+"symbol_07": [
+"symbols",
+1020,
+634,
+216,
+198,
+7
+],
+"symbol_08": [
+"symbols",
+1363,
+638,
+209,
+184,
+8
+],
+"author_picker": [
+"ui_author",
+509,
+649,
+903,
+223,
+2
+],
+"author_cell": [
+"ui_author",
+879,
+249,
+163,
+163,
+4
+],
+"tray": [
+"ui_game",
+212,
+897,
+1496,
+161,
+2
+],
+"trophy_banner": [
+"ui_game",
+662,
+446,
+596,
+102,
+4
+],
+"save_icon": [
+"ui_game",
+1693,
+143,
+89,
+89,
+6
+],
+"button_close": [
+"ui_game",
+1464,
+144,
+88,
+88,
+7
+],
+"tooltip_right": [
+"ui_game",
+1250,
+152,
+28,
+66,
+9
+],
+"tooltip_mid": [
+"ui_game",
+1210,
+152,
+40,
+66,
+10
+],
+"tooltip_left": [
+"ui_game",
+1182,
+152,
+28,
+66,
+11
+],
+"cursor_turn": [
+"ui_game",
+874,
+156,
+57,
+52,
+13
+],
+"cursor_grab": [
+"ui_game",
+620,
+157,
+59,
+54,
+14
+],
+"cursor_hand": [
+"ui_game",
+372,
+149,
+56,
+65,
+15
+],
+"cursor_default": [
+"ui_game",
+121,
+151,
+50,
+64,
+16
+],
+"pivot_cursor_turn": [
+"ui_game",
+923,
+179,
+6,
+6,
+17
+],
+"pivot_cursor_grab": [
+"ui_game",
+649,
+179,
+6,
+6,
+18
+],
+"pivot_cursor_hand": [
+"ui_game",
+393,
+153,
+6,
+6,
+19
+],
+"pivot_cursor_default": [
+"ui_game",
+123,
+153,
+6,
+6,
+20
+],
+"lock_author": [
+"ui_menu",
+1309,
+571,
+82,
+82,
+3
+],
+"button_hover_03": [
+"ui_menu",
+756,
+553,
+424,
+109,
+5
+],
+"button_hover_02": [
+"ui_menu",
+759,
+553,
+419,
+109,
+6
+],
+"button_hover_01": [
+"ui_menu",
+757,
+551,
+425,
+114,
+7
+],
+"button_idle_03": [
+"ui_menu",
+748,
+561,
+424,
+109,
+9
+],
+"button_idle_02": [
+"ui_menu",
+751,
+561,
+419,
+109,
+10
+],
+"button_idle_01": [
+"ui_menu",
+749,
+559,
+425,
+114,
+11
+],
+"logo": [
+"ui_menu",
+448,
+111,
+988,
+319,
+13
+],
+"dialog_panel": [
+"ui_panels",
+560,
+316,
+800,
+449,
+2
+],
+"pause_panel": [
+"ui_panels",
+561,
+191,
+800,
+699,
+4
+],
+"closeup_frame": [
+"ui_panels",
+211,
+91,
+1498,
+898,
+6
+],
+"manual_spread": [
+"ui_panels",
+167,
+79,
+1585,
+928,
+8
+],
+"manual_spread_dirty": [
+"ui_panels",
+167,
+80,
+1585,
+929,
+9
+],
+"manual_cover": [
+"ui_panels",
+566,
+73,
+786,
+933,
+11
+],
+"letter": [
+"ui_panels",
+516,
+56,
+886,
+988,
+13
+],
+"settings_panel": [
+"ui_settings",
+412,
+161,
+1098,
+760,
+2
+],
+"toggle_socket": [
+"ui_settings",
+1164,
+559,
+132,
+72,
+4
+],
+"toggle_off": [
+"ui_settings",
+933,
+557,
+135,
+76,
+5
+],
+"toggle_on": [
+"ui_settings",
+703,
+557,
+134,
+76,
+6
+],
+"slider_track": [
+"ui_settings",
+702,
+330,
+516,
+39,
+8
+],
+"slider_knob": [
+"ui_settings",
+1303,
+321,
+58,
+58,
+9
+],
+"stand": [
+"unicorn",
+830,
+936,
+960,
+137,
+1
+],
+"legs_player_back": [
+"unicorn",
+1432,
+593,
+298,
+435,
+2
+],
+"legs_animal_back": [
+"unicorn",
+1433,
+584,
+294,
+450,
+3
+],
+"legs_toy_back": [
+"unicorn",
+1500,
+605,
+209,
+410,
+4
+],
+"tail_player": [
+"unicorn",
+1675,
+485,
+159,
+424,
+5
+],
+"tail_animal": [
+"unicorn",
+1658,
+478,
+228,
+438,
+6
+],
+"tail_toy": [
+"unicorn",
+1648,
+468,
+211,
+472,
+7
+],
+"heart_cavity": [
+"unicorn",
+940,
+532,
+124,
+124,
+8
+],
+"heart_player": [
+"unicorn",
+958,
+533,
+92,
+113,
+9
+],
+"heart_animal": [
+"unicorn",
+952,
+544,
+96,
+92,
+10
+],
+"heart_toy": [
+"unicorn",
+960,
+553,
+84,
+81,
+11
+],
+"body_toy": [
+"unicorn",
+879,
+371,
+852,
+391,
+12
+],
+"legs_player_front": [
+"unicorn",
+846,
+665,
+336,
+371,
+13
+],
+"legs_animal_front": [
+"unicorn",
+849,
+660,
+328,
+380,
+14
+],
+"legs_toy_front": [
+"unicorn",
+924,
+671,
+238,
+350,
+15
+],
+"head_toy_ear_back": [
+"unicorn",
+979,
+276,
+72,
+128,
+16
+],
+"head_toy": [
+"unicorn",
+625,
+258,
+488,
+340,
+17
+],
+"head_toy_jaw": [
+"unicorn",
+636,
+540,
+201,
+86,
+18
+],
+"mane_player": [
+"unicorn",
+882,
+322,
+306,
+230,
+19
+],
+"mane_animal": [
+"unicorn",
+896,
+308,
+292,
+203,
+20
+],
+"mane_toy": [
+"unicorn",
+885,
+328,
+281,
+225,
+21
+],
+"mouth_chew_02": [
+"unicorn",
+636,
+520,
+201,
+122,
+22
+],
+"mouth_chew_01": [
+"unicorn",
+630,
+520,
+207,
+114,
+23
+],
+"mouth_bite_02": [
+"unicorn",
+636,
+513,
+201,
+165,
+24
+],
+"mouth_bite_01": [
+"unicorn",
+636,
+513,
+201,
+139,
+25
+],
+"eyes_player": [
+"unicorn",
+792,
+371,
+124,
+90,
+26
+],
+"eyes_animal": [
+"unicorn",
+817,
+380,
+74,
+97,
+27
+],
+"eyes_toy": [
+"unicorn",
+820,
+382,
+68,
+84,
+28
+],
+"horn_player": [
+"unicorn",
+763,
+163,
+171,
+229,
+29
+],
+"horn_animal": [
+"unicorn",
+849,
+171,
+165,
+220,
+30
+],
+"horn_toy": [
+"unicorn",
+833,
+172,
+98,
+216,
+31
+],
+"pivot_neck": [
+"unicorn",
+1028,
+453,
+24,
+24,
+32
+]
+}
