@@ -1,0 +1,33 @@
+{
+  "name": "unicorn",
+  "productName": "Unicorn",
+  "version": "0.1.0",
+  "description": "Хоррор-игра про сборку единорога",
+  "private": true,
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "electron": "npm run build && electron .",
+    "dist:win": "npm run build && electron-builder --win zip --x64",
+    "dist:linux": "npm run build && electron-builder --linux dir"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "electron": "33.4.11",
+    "electron-builder": "25.1.8",
+    "phaser": "3.90.0",
+    "typescript": "5.6.3",
+    "vite": "5.4.11"
+  },
+  "build": {
+    "appId": "local.unicorn.game",
+    "productName": "Unicorn",
+    "directories": { "output": "release" },
+    "files": ["dist/**/*", "electron/**/*", "package.json"],
+    "extraFiles": [{ "from": "build/ПРОЧТИ.txt", "to": "ПРОЧТИ.txt" }],
+    "win": { "target": [{ "target": "zip", "arch": ["x64"] }], "signAndEditExecutable": false },
+    "linux": { "target": ["dir"] },
+    "artifactName": "Unicorn-${version}-${os}.${ext}"
+  }
+}
