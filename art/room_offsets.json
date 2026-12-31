@@ -1,0 +1,8 @@
+{
+  "comment": "x of each file inside the 4480x1080 panorama; y is always 0. Draw order: bg, left, center, right, desk",
+  "room_bg": 0,
+  "room_left": 560,
+  "room_center": 1640,
+  "room_right": 2600,
+  "room_desk": 860
+}
